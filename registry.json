@@ -104,8 +104,8 @@
         "fr": "GitHub"
       },
       "description": {
-        "en": "Pull requests with their diffs and comments, GitHub Actions and tags, in the Git panel (Ardoise 2.8+)",
-        "fr": "Pull requests avec leurs diffs et commentaires, GitHub Actions et étiquettes, dans le panneau Git (Ardoise 2.8+)"
+        "en": "Pull requests with their diffs and comments, GitHub Actions, tags and releases, in the Git panel (Ardoise 2.21+)",
+        "fr": "Pull requests avec leurs diffs et commentaires, GitHub Actions, étiquettes et versions, dans le panneau Git (Ardoise 2.21+)"
       },
       "repository": "ardoise-editor/plugin-github"
     },
@@ -116,8 +116,8 @@
         "fr": "GitLab"
       },
       "description": {
-        "en": "Merge requests with their diffs and comments, pipelines and tags, in the Git panel (Ardoise 2.8+)",
-        "fr": "Merge requests avec leurs diffs et commentaires, pipelines et étiquettes, dans le panneau Git (Ardoise 2.8+)"
+        "en": "Merge requests with their diffs and comments, pipelines, tags and releases, in the Git panel (Ardoise 2.21+)",
+        "fr": "Merge requests avec leurs diffs et commentaires, pipelines, étiquettes et versions, dans le panneau Git (Ardoise 2.21+)"
       },
       "repository": "ardoise-editor/plugin-gitlab"
     },
