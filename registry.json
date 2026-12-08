@@ -56,8 +56,8 @@
         "fr": "Fichiers distants"
       },
       "description": {
-        "en": "Open and edit files of another machine over SSH",
-        "fr": "Ouvrir et modifier les fichiers d'une autre machine par SSH"
+        "en": "The files of other machines over SSH or SFTP: edit them, manage them, search them, and open a terminal there",
+        "fr": "Les fichiers d'autres machines par SSH ou SFTP : les modifier, les gérer, y chercher, et ouvrir un terminal"
       },
       "repository": "ardoise-editor/plugin-remote"
     },
